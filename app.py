@@ -20,7 +20,7 @@ logging.basicConfig(
 )
 LOG = logging.getLogger("cpu-burner-demo")
 
-REPO_URL = os.environ.get("SOURCE_REPO", "https://github.com/guptasiddharth/cpu-burner-demo")
+REPO_URL = os.environ.get("SOURCE_REPO", "https://github.com/gsiddh/cpu-burner-demo")
 ENABLE_CPU_BUG = os.environ.get("ENABLE_CPU_BUG", "1") == "1"
 PORT = int(os.environ.get("PORT", "8080"))
 
